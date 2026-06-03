@@ -18,7 +18,7 @@ import androidx.compose.ui.unit.dp
 //             ¿Por qué ocurre esto? Agrega un comentario explicando el problema.
 @Composable
 fun ContadorScreen() {
-    var count = 0 // No funciona: ???
+    var count = 0 // No funciona: Porque la variable común no se mantiene en recomposición
 
     Column(
         modifier = Modifier
